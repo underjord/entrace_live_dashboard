@@ -47,10 +47,10 @@ defmodule EntraceLiveDashboard.MixProject do
   defp deps do
     [
       {:phoenix, "~> 1.7"},
-      {:phoenix_live_view, "~> 0.19"},
-      {:phoenix_live_dashboard, "~> 0.8"},
+      {:phoenix_live_view, "~> 0.19 or ~> 1.0"},
+      {:phoenix_live_dashboard, "~> 0.8 or ~> 0.9"},
       {:jason, "~> 1.2"},
-      {:entrace, "~> 0.1"},
+      {:entrace, "~> 0.1 or ~> 0.2"},
       {:ex_doc, "~> 0.31", only: :dev, runtime: false}
     ]
   end
